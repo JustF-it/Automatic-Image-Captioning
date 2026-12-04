@@ -9,6 +9,8 @@ model, which is small enough to run on a normal laptop CPU. No API key is needed
 
 Started as a project for my Python studies with IBM, then polished for GitHub.
 
+![Screenshot of the app](static/screenshot.jpeg)
+
 ## How it works
 
 1. You paste the link of a web page into the Gradio interface
@@ -28,6 +30,7 @@ If no image can be captioned, you get a clear message instead of an empty file.
 ## What's inside
 
 ```
+static/                   # folder with screenshot
 automatic_captioning.py   # the Python app with Gradio interface
 requirements.txt          # the packages needed to run the app
 README.md                 # this file
@@ -49,6 +52,16 @@ pip install -r requirements.txt
 
 python automatic_captioning.py
 ```
+
+If `python3 -m venv` fails (common on Debian/Ubuntu and in cloud environments),
+delete the broken folder with `rm -rf .venv`, then either install the venv module
+with `sudo apt install python3-venv`, or use virtualenv instead:
+
+```bash
+python3 -m pip install --user virtualenv
+python3 -m virtualenv .venv
+```
+Then continue from the `source .venv/bin/activate` line above.
 
 The model is downloaded from Hugging Face the first time you run the app,
 so the first start takes a little longer.
