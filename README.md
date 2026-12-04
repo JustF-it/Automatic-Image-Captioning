@@ -67,8 +67,10 @@ The model is downloaded from Hugging Face the first time you run the app,
 so the first start takes a little longer.
 
 Open the local address printed in the terminal (usually `http://127.0.0.1:7860`),
-paste a link and click **Submit**. A progress bar shows how far it is, and the
-CSV appears when it is finished.
+paste a link and click **Submit**.
+
+You'll see a progress bar while the images are processed, 
+and the CSV appears when it's finished.
 
 The settings (default link, minimum image size, prompt, model) are at the top
 of `automatic_captioning.py`.
@@ -93,7 +95,7 @@ is already saved on your computer, so it won't be downloaded a second time.
 
 | URL | Caption |
 |---|---|
-| https://example.com/image.jpg | caption written by the model |
+| https://example.com/image.jpg | Caption written by the model |
 
 ## Notes and limitations
 
